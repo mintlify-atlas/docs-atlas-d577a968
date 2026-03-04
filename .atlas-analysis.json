@@ -1,0 +1,115 @@
+{
+  "projectType": "saas",
+  "projectName": "Doba Music",
+  "projectDescription": "Omnichain music NFT platform enabling artists to publish, sell, and split revenue across multiple blockchains.",
+  "theme": "palm",
+  "primaryColor": "#8B5CF6",
+  "lightColor": "#A78BFA",
+  "darkColor": "#7C3AED",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "introduction",
+              "quickstart"
+            ]
+          },
+          {
+            "group": "For Users",
+            "pages": [
+              "users/discovering-music",
+              "users/collecting-nfts",
+              "users/wallet-setup"
+            ]
+          },
+          {
+            "group": "For Artists",
+            "pages": [
+              "artists/publishing-music",
+              "artists/collaborators",
+              "artists/revenue-splits",
+              "artists/omnichain-sync"
+            ]
+          },
+          {
+            "group": "Platform",
+            "pages": [
+              "platform/how-it-works",
+              "platform/pricing",
+              "platform/supported-chains"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Smart Contracts",
+        "groups": [
+          {
+            "group": "Overview",
+            "pages": [
+              "contracts/architecture",
+              "contracts/deployments"
+            ]
+          },
+          {
+            "group": "Core Contracts",
+            "pages": [
+              "contracts/doba",
+              "contracts/doba-splitter"
+            ]
+          },
+          {
+            "group": "Integration",
+            "pages": [
+              "contracts/integration-guide",
+              "contracts/events"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "API Reference",
+        "groups": [
+          {
+            "group": "Getting Started",
+            "pages": [
+              "api/overview",
+              "api/authentication"
+            ]
+          },
+          {
+            "group": "Endpoints",
+            "pages": [
+              "api/tracks",
+              "api/metadata",
+              "api/admin"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Omnichain music NFTs via LayerZero",
+    "Automated revenue splitting for collaborators",
+    "ERC-1155 multi-edition NFT standard",
+    "0.99 USDC mint price with 93% artist share",
+    "Cross-chain song synchronization",
+    "IPFS metadata storage",
+    "Free streaming with pay-to-own model",
+    "Multi-language support (i18n)"
+  ],
+  "publicApiSurface": [
+    "POST /admin/tracks - Add new track",
+    "GET /tracks - List all tracks",
+    "GET /metadata/:tokenId - Get NFT metadata",
+    "Doba.publish() - Publish new collection",
+    "Doba.mint() - Mint NFT from collection",
+    "Doba.syncSong() - Sync to another chain",
+    "DobaSplitter.release() - Distribute revenue"
+  ]
+}
